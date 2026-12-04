@@ -18,6 +18,7 @@ A research institute studying emerging technology and the futures it makes possi
 | [hindsight](https://github.com/envisioning/hindsight) | Published forecasts, checked against what happened. Each claim is dated, sourced and graded, with the evidence cited. Hindsight has no total score and does not rank forecasters. [envisioning.com/hindsight](https://www.envisioning.com/hindsight) |
 | [national-capability-benchmark](https://github.com/envisioning/national-capability-benchmark) | What a country is capable of: anticipating, coordinating, learning, adapting, building. Nine dimensions, no headline ranking. [ncb.envisioning.com](https://ncb.envisioning.com) |
 | [signals-benchmark](https://github.com/envisioning/signals-benchmark) | Open leaderboard for LLMs on signal-of-change generation. Multi-sector briefs, web-grounded judges, four-axis scoring. [signals.envisioning.com/benchmark](https://signals.envisioning.com/benchmark) |
+| [vox-silici](https://github.com/envisioning/vox-silici) | Asks several language models how each group in a population would react to a policy or a post, and shows where the models disagree. It runs on the model subscriptions you already have, from the command line or as an MCP server, and keeps the results on your machine. |
 
 ### Agents
 
